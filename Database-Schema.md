@@ -55,3 +55,4 @@
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | tagname     | string    | not null, unique      |
+
