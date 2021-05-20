@@ -1,5 +1,5 @@
 # MVP List
-This project is based on Flickr. INSERTNAMEHERE, a Flickr clone focused on concert photos, is an application that allows users to share photos in albums, comment on photos, like photos, and follow other users.
+This project is based on Flickr. Concrt, a Flickr clone focused on concert photos, is an application that allows users to share photos in albums, comment on photos, like photos, and follow other users.
 ## 1. New account creation, log in, log out
 * Users can sign up, log in, and log out. 
 * Users can't use certain features without logging in. 
