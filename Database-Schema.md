@@ -56,4 +56,4 @@
 | id          | integer   | not null, primary key |
 | tagname     | string    | not null, unique      |
 
-![](https://github.com/adamLovettApps/solo-project-0521/blob/main/assets/er.png?raw=true)
+![](https://github.com/adamLovettApps/solo-project-0521/blob/main/assets/er-color.png?raw=true)
