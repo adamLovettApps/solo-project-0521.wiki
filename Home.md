@@ -8,4 +8,6 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/adamLovettApps/solo-project-0521/wiki/Database-Schema)
 Schema of the PostgresQL database.
 ## [API Routes](https://github.com/adamLovettApps/solo-project-0521/wiki/API-Documentation)
-List of expected API routes for features
+List of API routes for features
+## [Frontend Routes](https://github.com/adamLovettApps/solo-project-0521/wiki/Frontend-Routes)
+List of frontend routes for features.
