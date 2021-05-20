@@ -14,16 +14,21 @@ Users will be able to navigate to the site from any web browser.
 ## 4. Photos
 * Logged in users can upload photos to their albums.
 * Logged in users can delete photos from their albums.
-## 5. Tags
+## 5. Comments
+* All users can see comments on photos.
+* Logged in users can add comments to photos.
+* Logged in users can edit their comments on photots.
+* Logged in users can delete their comments on photos.
+## 6. Tags
 * Logged in users can add tags to their photos.
 * All users can display photos by tag.
-## 6. Favorites
+## 7. Favorites
 * Logged in users can favorite photos.
 * Logged in users can see all their favorited photos displayed.
-## 7. Follows
+## 8. Follows
 * Logged in users can follow other users.
 * Logged in users can see a sampling of recent photos from users they follow.
-## 8. Production Readme
+## 9. Production Readme
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
