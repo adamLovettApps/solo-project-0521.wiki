@@ -1,10 +1,13 @@
 # Users
-| Column Name    | Data Type     | Details               |
-| -------------- | ------------- | --------------------- |
-| id             | integer       | not null, primary key |
-| username       | string        | not null, unique      |
-| email          | string        | not null, unique      |
-| hashedPassword | string.binary | not null              |
+| Column Name     | Data Type     | Details               |
+| --------------- | ------------- | --------------------- |
+| id              | integer       | not null, primary key |
+| username        | string        | not null, unique      |
+| email           | string        | not null, unique      |
+| profilePhotoUrl | string        |                       |
+| coverPhotoUrl   | string        |                       |
+| email           | string        | not null, unique      |
+| hashedPassword  | string.binary | not null              |
 
 # Photos
 | Column Name | Data Type | Details               |
@@ -13,6 +16,7 @@
 | albumId     | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | url         | string    | not null              |
+| caption     | string    |                       |
 
 # Albums
 | Column Name | Data Type | Details               |
